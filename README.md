@@ -82,6 +82,8 @@ vendor/bin/phpunit                                                              
 PAYU_POS_ID=… PAYU_CLIENT_ID=… PAYU_CLIENT_SECRET=… vendor/bin/phpunit --group sandbox  # against PayU's sandbox
 ```
 
+Sandbox cards (expiry 12/29, CVV 123): `4444333322221111` approved · `5000105018126595` declined · `4245757666349685` 3-D Secure challenge (the sandbox sends the challenge to an internal PayU simulator that is not publicly reachable). When PayU recognises the buyer's e-mail in Click to Pay, choose "Card" to enter a new card.
+
 ## Changelog
 
 - **1.0.0** — first release.
